@@ -1,7 +1,7 @@
 // Copyright 2017 - Samuel Dominic Chukwuemeka (Samdom For Peace)
 // www.samuelchukwuemeka.com
 // www.chukwuemekasamuel.com
-// www.chukwuemeka-samuel.appspot.com
+
 
 "use strict";
 
